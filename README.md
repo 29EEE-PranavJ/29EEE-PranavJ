@@ -6,22 +6,13 @@ I am passionate about building systems at the intersection of **ASIC VLSI, Low P
 
 ### 🛠️ Technical Skills
 - **Hardware & Simulation:** LTspice, Verilog (Digital Design), Cadence Genus, Tinkercad, NanoHub, ModelSim
-- **Computing:** MATLAB, Simulink,Reneseas Go Configure,Simscape,Control design, Basic Python & Java
+- **Computing:** Vivado, Verilator, Openlane, MATLAB, Simulink,Reneseas Go Configure,Simscape,Control design, Basic Python & Java
 - **Core Knowledge:** Semiconductor Device Physics, Circuit Analysis, Renewable Energy Systems
 
-### 🚀 Key Projects
-
-- **FPGA based Boost Converter:** A Boost Converter based on P&O MPPT logic assisted by Verilog implementation for controlling power.
-- **SAGE — Edge AI Biomedical System for Real-Time Physiological Risk Monitoring:** A secure, AI-powered personal health companion that delivers real-time, privacy-preserving health monitoring and early warning — entirely on-device, with no cloud dependency.
-- **SuperConductor Storage assisted by ML:** A Ensemble Regression model assisted Storage Mechanism for SMES for Future Energy Demands.
-- **Swarm Hardware for Intelligent Electronic Layered Defence:** A Reconfigurable Swarm-based Defence Architecture prototype for Adaptive Aerial Threat Detection.
-- **Adaptive Energy Distribution for Futuristic Transport:** Adaptive Energy Management Controller for Hyperloop Systems.
-- **Smart Grid Stabilization:** Quantum-inspired Nonlinear Feedback System using DTC Dynamics.
-- **EV Safety:** Designed a Comparator-Based Battery Safety Protection Device (BSPD).
-- **VLSI:** Implementing fundamental digital circuits in Verilog.
 
 ### 🏆 Achievements
 - **Hackathon Winner:** 1st Prize in Electrical Stream Hackathon (Zuraa Formula Student, 2026).
+- **Hackathon Winner** 3rd Prize in Piccunovo Innovation by Atrivatech 2026.
 - **Innovation Challenge Winner:** 3rd Prize in Picuno Innovation Challenge 2026.
 - **Internal SIH Round:** Selected as top 101 teams among +800 applied teams.
 - **Resource Person:** Led  workshop on IC Building in LTspice for IEEE SSCS Student Chapter.
